@@ -1,26 +1,26 @@
 class Kb < Formula
   desc "Git-native specification verification and drift detection for AI coding agents"
   homepage "https://github.com/mdwitr0/kb"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mdwitr0/kb/releases/download/v0.4.0/kb_0.4.0_darwin_arm64.tar.gz"
-      sha256 "a03be249ca7b39c90063f825112426a938fa29fa67d691cd90420dd79644ba3e"
+      url "https://github.com/mdwitr0/kb/releases/download/v0.4.1/kb_0.4.1_darwin_arm64.tar.gz"
+      sha256 "40acd7a596ec5022380ad32efd36f0aa99bd43533aeb8090c44fcf5471b53be6"
     else
-      url "https://github.com/mdwitr0/kb/releases/download/v0.4.0/kb_0.4.0_darwin_amd64.tar.gz"
-      sha256 "c0debd2e4c8de17dd7f401aeec472682dca635bcd07d442fe28608fc0d948b03"
+      url "https://github.com/mdwitr0/kb/releases/download/v0.4.1/kb_0.4.1_darwin_amd64.tar.gz"
+      sha256 "c2c0e23e6a4a6de543e6117bbb9315ced8d1066800953cc55525be472c70c749"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mdwitr0/kb/releases/download/v0.4.0/kb_0.4.0_linux_arm64.tar.gz"
-      sha256 "945c7a0553e12769d70f82d1599ded46bee9ae37742f84795cac91df02a19a8c"
+      url "https://github.com/mdwitr0/kb/releases/download/v0.4.1/kb_0.4.1_linux_arm64.tar.gz"
+      sha256 "58c361aed3f5042b9dd43711bb16d1bc27492406147dbff14b63463f9a2143ac"
     else
-      url "https://github.com/mdwitr0/kb/releases/download/v0.4.0/kb_0.4.0_linux_amd64.tar.gz"
-      sha256 "e6e4781572a8654935d2b8720dad2332a3b8a134d753bdb4b0873f043d2b027a"
+      url "https://github.com/mdwitr0/kb/releases/download/v0.4.1/kb_0.4.1_linux_amd64.tar.gz"
+      sha256 "8c63964c43709d5177460a78c10d491fc73131d64281a07521fa38b583fc9d28"
     end
   end
 
